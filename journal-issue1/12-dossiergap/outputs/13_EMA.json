@@ -1,0 +1,11 @@
+{
+ "index": 13,
+ "source": "EMA",
+ "drug": "mavacamten",
+ "brand": "Camzyos",
+ "status": "failed",
+ "error": "SectionNotFoundError",
+ "message": "cannot locate efficacy section: no '2.X Clinical efficacy' or fallback anchor ('Clinical efficacy' / 'Discussion on clinical efficacy' / 'Main studies') matched",
+ "trace": "Traceback (most recent call last):\n  File \"C:\\Projects\\journal-issue1\\papers\\12-dossiergap\\code\\run_sources.py\", line 26, in one\n    res.update(status=\"extracted\", record=fn(entry, REPO / \"cache\").model_dump())\n                                          ~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\pipeline.py\", line 103, in _ema_for\n    eff_range = find_ema_efficacy(pdf)\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\parse\\ema_sections.py\", line 88, in find_efficacy_section\n    return find_efficacy_section_in_pages(pages)\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\parse\\ema_sections.py\", line 69, in find_efficacy_section_in_pages\n    raise SectionNotFoundError(\n    ...<3 lines>...\n    )\ndossiergap.parse.ema_sections.SectionNotFoundError: cannot locate efficacy section: no '2.X Clinical efficacy' or fallback anchor ('Clinical efficacy' / 'Discussion on clinical efficacy' / 'Main studies') matched\n",
+ "seconds": 142
+}

@@ -1,0 +1,11 @@
+{
+ "index": 13,
+ "source": "FDA",
+ "drug": "mavacamten",
+ "brand": "Camzyos",
+ "status": "failed",
+ "error": "ExtractionError",
+ "message": "could not extract N randomized: no match for narrative pattern '(\\d+) (subjects|patients|participants) (were )?randomized' or 'randomized (\\d+) (subjects|patients|participants)' with N >= 100, and no disposition-table anchor (Subjects in population / Analysis set / FAS / ITT / Total randomized / Full analysis set) yielded a valid N. Negated matches like 'Not Randomized N' are deliberately skipped.",
+ "trace": "                                ~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\pipeline.py\", line 83, in _fda_for\n    record = extract_fda_trial(\n        pdf, eff_range,\n    ...<3 lines>...\n        sponsor=entry.brand_us or entry.drug_inn,\n    )\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\parse\\fda_trials.py\", line 126, in extract_primary_trial_from_pdf\n    return extract_primary_trial(\n        pages,\n    ...<3 lines>...\n        sponsor=sponsor,\n    )\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\parse\\fda_trials.py\", line 82, in extract_primary_trial\n    n_random, n_pg = extract_n_randomized(efficacy_pages)\n                     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\parse\\_common_extract.py\", line 345, in extract_n_randomized\n    raise ExtractionError(\n    ...<7 lines>...\n    )\ndossiergap.parse._common_extract.ExtractionError: could not extract N randomized: no match for narrative pattern '(\\d+) (subjects|patients|participants) (were )?randomized' or 'randomized (\\d+) (subjects|patients|participants)' with N >= 100, and no disposition-table anchor (Subjects in population / Analysis set / FAS / ITT / Total randomized / Full analysis set) yielded a valid N. Negated matches like 'Not Randomized N' are deliberately skipped.\n",
+ "seconds": 49
+}

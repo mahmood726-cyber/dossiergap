@@ -1,0 +1,31 @@
+{
+ "index": 5,
+ "source": "EMA",
+ "drug": "edoxaban",
+ "brand": "Savaysa",
+ "status": "extracted",
+ "record": {
+  "source": "EMA",
+  "dossier_id": "EMEA/H/C/002629",
+  "drug_inn": "edoxaban",
+  "sponsor": "Savaysa",
+  "trial_phase": "2",
+  "nct_id": null,
+  "n_randomized": 1146,
+  "primary_outcome": "supported by secondary analyses of patients with fatal strokes (80 vs",
+  "effect_metric": "HR",
+  "effect_estimate": 0.87,
+  "effect_ci_low": 0.709,
+  "effect_ci_high": 1.068,
+  "reported_in_label": true,
+  "pivotal_strict": true,
+  "pivotal_inclusive": true,
+  "source_page_refs": [
+   56,
+   59,
+   67,
+   94
+  ]
+ },
+ "seconds": 348
+}

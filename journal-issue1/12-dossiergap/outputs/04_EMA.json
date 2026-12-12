@@ -1,0 +1,31 @@
+{
+ "index": 4,
+ "source": "EMA",
+ "drug": "selexipag",
+ "brand": "Uptravi",
+ "status": "extracted",
+ "record": {
+  "source": "EMA",
+  "dossier_id": "EMEA/H/C/003774",
+  "drug_inn": "selexipag",
+  "sponsor": "Uptravi",
+  "trial_phase": "2",
+  "nct_id": null,
+  "n_randomized": 1150,
+  "primary_outcome": "consistent for hospitalization for PAH, parenteral prostanoid or oxygen therapy",
+  "effect_metric": "HR",
+  "effect_estimate": 0.67,
+  "effect_ci_low": 0.46,
+  "effect_ci_high": 0.98,
+  "reported_in_label": true,
+  "pivotal_strict": true,
+  "pivotal_inclusive": true,
+  "source_page_refs": [
+   45,
+   51,
+   60,
+   72
+  ]
+ },
+ "seconds": 151
+}

@@ -1,0 +1,25 @@
+﻿brand,drug,source,trial,pmid,ratio_primary,result,hr,lo,hi,n,phase,hr_ci_ok,n_exact,phase_ok,outcome_ok,outcome_text,seconds
+Entresto,sacubitril/valsartan,EMA,PARADIGM-HF,25176015,True,record,0.8,0.73,0.87,8442,2,True,True,False,False,observed for the baseline NYHA class I/II vs,175
+Entresto,sacubitril/valsartan,FDA,PARADIGM-HF,25176015,True,record,0.8,0.73,0.87,8442,3,True,True,True,True,cardiovascular death or first heart failure hospitalization,429
+Corlanor,ivabradine,FDA,SHIFT,20801500,True,no effect estimate,,,,,,,,,,,107
+Praluent,alirocumab,EMA,ODYSSEY LONG TERM,25773378,False,no effect estimate,,,,,,,,,,,116
+Praluent,alirocumab,FDA,ODYSSEY LONG TERM,25773378,False,no effect estimate,,,,,,,,,,,159
+Repatha,evolocumab,EMA,DESCARTES,24678979,False,no effect estimate,,,,,,,,,,,127
+Repatha,evolocumab,FDA,DESCARTES,24678979,False,no effect estimate,,,,,,,,,,,245
+Uptravi,selexipag,EMA,GRIPHON,26699168,True,record,0.67,0.46,0.98,1150,2,False,False,False,False,"consistent for hospitalization for PAH, parenteral prostanoid or oxygen therapy",151
+Uptravi,selexipag,FDA,GRIPHON,26699168,True,no number randomised,,,,,,,,,,,85
+Savaysa,edoxaban,EMA,ENGAGE AF-TIMI 48,24251359,True,record,0.87,0.71,1.07,1146,2,False,False,False,False,supported by secondary analyses of patients with fatal strokes (80 vs,348
+Vyndaqel,tafamidis,EMA,ATTR-ACT,30145929,False,no effect estimate,,,,,,,,,,,59
+Nexletol,bempedoic acid,EMA,CLEAR Harmony,30865796,False,no effect estimate,,,,,,,,,,,149
+Nexletol,bempedoic acid,FDA,CLEAR Harmony,30865796,False,no efficacy section,,,,,,,,,,,61
+Leqvio,inclisiran,EMA,ORION-10 and -11,32187462,False,no number randomised,,,,,,,,,,,161
+Verquvo,vericiguat,EMA,VICTORIA,32222134,True,record,0.9,0.82,0.98,5050,3,True,True,True,False,found with HRs larger than the overall effect,295
+Verquvo,vericiguat,FDA,VICTORIA,32222134,True,no number randomised,,,,,,,,,,,65
+Kerendia,finerenone,FDA,FIDELIO-DKD,33264825,True,no efficacy section,,,,,,,,,,,20
+Camzyos,mavacamten,EMA,EXPLORER-HCM,32871100,False,no efficacy section,,,,,,,,,,,142
+Camzyos,mavacamten,FDA,EXPLORER-HCM,32871100,False,no number randomised,,,,,,,,,,,49
+Jardiance (HFpEF indication),empagliflozin,EMA,EMPEROR-Preserved,34449189,True,no effect estimate,,,,,,,,,,,88
+Farxiga (HFpEF indication),dapagliflozin,FDA,DELIVER,36027570,True,record,0.88,0.74,1.05,6263,3,False,True,True,False,"analyzed using a Cox proportional hazards model adjusting for treatment group, stratified by Type 2 Diabetes (T2D) status (Yes or No) at randomization",105
+Inpefa,sotagliflozin,FDA,SOLOIST-WHF,33200892,True,no efficacy section,,,,,,,,,,,37
+Wegovy (CV risk indication),semaglutide,EMA,SELECT,37952131,True,no efficacy section,,,,,,,,,,,108
+Wegovy (CV risk indication),semaglutide,FDA,SELECT,37952131,True,no effect estimate,,,,,,,,,,,132

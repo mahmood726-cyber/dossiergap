@@ -1,0 +1,11 @@
+{
+ "index": 16,
+ "source": "FDA",
+ "drug": "sotagliflozin",
+ "brand": "Inpefa",
+ "status": "failed",
+ "error": "SectionNotFoundError",
+ "message": "cannot locate efficacy section: no 'Review of Efficacy' or OtherR-template fallback anchor (Clinical Efficacy | Efficacy Review | Efficacy Summary | Clinical Studies | Pivotal Study | Pivotal Phase | Primary Efficacy | Efficacy Results | Efficacy Evaluation) matched, and no trial-name cluster with adequate mention density was found",
+ "trace": "Traceback (most recent call last):\n  File \"C:\\Projects\\journal-issue1\\papers\\12-dossiergap\\code\\run_sources.py\", line 26, in one\n    res.update(status=\"extracted\", record=fn(entry, REPO / \"cache\").model_dump())\n                                          ~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\pipeline.py\", line 82, in _fda_for\n    eff_range = find_fda_efficacy(pdf)\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\parse\\fda_sections.py\", line 236, in find_efficacy_section\n    return find_efficacy_section_in_pages(pages)\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\parse\\fda_sections.py\", line 204, in find_efficacy_section_in_pages\n    raise SectionNotFoundError(\n    ...<6 lines>...\n    )\ndossiergap.parse.fda_sections.SectionNotFoundError: cannot locate efficacy section: no 'Review of Efficacy' or OtherR-template fallback anchor (Clinical Efficacy | Efficacy Review | Efficacy Summary | Clinical Studies | Pivotal Study | Pivotal Phase | Primary Efficacy | Efficacy Results | Efficacy Evaluation) matched, and no trial-name cluster with adequate mention density was found\n",
+ "seconds": 37
+}

@@ -1,0 +1,26 @@
+24 dossiers; 24 to run
+1 FDA Corlanor failed ExtractionError 107 s
+0 EMA Entresto extracted  175 s
+2 FDA Praluent failed ExtractionError 159 s
+2 EMA Praluent failed ExtractionError 116 s
+3 EMA Repatha failed ExtractionError 127 s
+0 FDA Entresto extracted  429 s
+4 FDA Uptravi failed ExtractionError 85 s
+3 FDA Repatha failed ExtractionError 245 s
+6 EMA Vyndaqel failed ExtractionError 59 s
+4 EMA Uptravi extracted  151 s
+7 FDA Nexletol failed SectionNotFoundError 61 s
+7 EMA Nexletol failed ExtractionError 149 s
+10 EMA Leqvio failed ExtractionError 161 s
+11 FDA Verquvo failed ExtractionError 65 s
+12 FDA Kerendia failed SectionNotFoundError 20 s
+5 EMA Savaysa extracted  348 s
+13 FDA Camzyos failed ExtractionError 49 s
+14 EMA Jardiance (HFpEF indication) failed ExtractionError 88 s
+13 EMA Camzyos failed SectionNotFoundError 142 s
+16 FDA Inpefa failed SectionNotFoundError 37 s
+15 FDA Farxiga (HFpEF indication) extracted  105 s
+11 EMA Verquvo extracted  295 s
+18 FDA Wegovy (CV risk indication) failed ExtractionError 132 s
+18 EMA Wegovy (CV risk indication) failed SectionNotFoundError 108 s
+dossiers 24 extracted 6 rows 5

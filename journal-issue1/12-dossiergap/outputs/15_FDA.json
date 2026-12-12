@@ -1,0 +1,31 @@
+{
+ "index": 15,
+ "source": "FDA",
+ "drug": "dapagliflozin",
+ "brand": "Farxiga (HFpEF indication)",
+ "status": "extracted",
+ "record": {
+  "source": "FDA",
+  "dossier_id": "202293",
+  "drug_inn": "dapagliflozin",
+  "sponsor": "Farxiga (HFpEF indication)",
+  "trial_phase": "3",
+  "nct_id": "NCT03619213",
+  "n_randomized": 6263,
+  "primary_outcome": "analyzed using a Cox proportional hazards model adjusting for treatment group, stratified by Type 2 Diabetes (T2D) status (Yes or No) at randomization",
+  "effect_metric": "HR",
+  "effect_estimate": 0.88,
+  "effect_ci_low": 0.74,
+  "effect_ci_high": 1.05,
+  "reported_in_label": true,
+  "pivotal_strict": false,
+  "pivotal_inclusive": true,
+  "source_page_refs": [
+   99,
+   100,
+   102,
+   113
+  ]
+ },
+ "seconds": 105
+}

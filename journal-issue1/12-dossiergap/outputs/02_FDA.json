@@ -1,0 +1,11 @@
+{
+ "index": 2,
+ "source": "FDA",
+ "drug": "alirocumab",
+ "brand": "Praluent",
+ "status": "failed",
+ "error": "ExtractionError",
+ "message": "could not extract effect estimate: no match for 'HR <point>; 95% CI <low>, <high>' pattern in efficacy section",
+ "trace": "Traceback (most recent call last):\n  File \"C:\\Projects\\journal-issue1\\papers\\12-dossiergap\\code\\run_sources.py\", line 26, in one\n    res.update(status=\"extracted\", record=fn(entry, REPO / \"cache\").model_dump())\n                                          ~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\pipeline.py\", line 83, in _fda_for\n    record = extract_fda_trial(\n        pdf, eff_range,\n    ...<3 lines>...\n        sponsor=entry.brand_us or entry.drug_inn,\n    )\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\parse\\fda_trials.py\", line 126, in extract_primary_trial_from_pdf\n    return extract_primary_trial(\n        pages,\n    ...<3 lines>...\n        sponsor=sponsor,\n    )\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\parse\\fda_trials.py\", line 83, in extract_primary_trial\n    est, lo, hi, hr_pg = _extract_hr_ci(efficacy_pages)\n                         ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"<home>\\AppData\\Local\\Temp\\claude\\s\\179534491578\\scratchpad\\dg\\src\\dossiergap\\parse\\fda_trials.py\", line 61, in _extract_hr_ci\n    raise ExtractionError(\n    ...<2 lines>...\n    )\ndossiergap.parse._common_extract.ExtractionError: could not extract effect estimate: no match for 'HR <point>; 95% CI <low>, <high>' pattern in efficacy section\n",
+ "seconds": 159
+}

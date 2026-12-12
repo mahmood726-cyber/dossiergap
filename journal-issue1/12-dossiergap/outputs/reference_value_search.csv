@@ -1,0 +1,15 @@
+brand,source,result,pages,pages_without_text,trial_name_mentions,pages_with_published_estimate,found
+Entresto,EMA,record,115,0,88,72 75 106,True
+Entresto,FDA,record,299,0,290,10 22 55 68,True
+Corlanor,FDA,no effect estimate,428,170,399,12 277 300 302,True
+Uptravi,EMA,record,117,0,70,,False
+Uptravi,FDA,no number randomised,147,29,85,55,True
+Savaysa,EMA,record,138,0,154,66 87 130,True
+Verquvo,EMA,record,150,11,93,78 89 92 97 143 146 147,True
+Verquvo,FDA,no number randomised,105,1,31,,False
+Kerendia,FDA,no efficacy section,51,0,1,,False
+Jardiance (HFpEF indication),EMA,no effect estimate,99,0,0,,False
+Farxiga (HFpEF indication),FDA,record,162,12,151,52 75 81 107,True
+Inpefa,FDA,no efficacy section,48,1,13,,False
+Wegovy (CV risk indication),EMA,no efficacy section,177,0,5,,False
+Wegovy (CV risk indication),FDA,no effect estimate,300,14,211,67 72 80 106 115,True

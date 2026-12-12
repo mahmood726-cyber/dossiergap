@@ -1,0 +1,18 @@
+{
+ "documents": 24,
+ "ratio_primary_documents": 14,
+ "section_found": 19,
+ "records": 6,
+ "hr_ci_ok": 3,
+ "hr_ci_n_ok": 3,
+ "n_exact": 4,
+ "phase_ok": 3,
+ "outcome_ok": 1,
+ "all_fields_ok": 1,
+ "failures": {
+  "no efficacy section": 5,
+  "no effect estimate": 9,
+  "no number randomised": 4
+ },
+ "process_seconds_total": 3413
+}

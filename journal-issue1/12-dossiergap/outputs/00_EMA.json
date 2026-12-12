@@ -1,0 +1,31 @@
+{
+ "index": 0,
+ "source": "EMA",
+ "drug": "sacubitril/valsartan",
+ "brand": "Entresto",
+ "status": "extracted",
+ "record": {
+  "source": "EMA",
+  "dossier_id": "EMEA/H/C/004062",
+  "drug_inn": "sacubitril/valsartan",
+  "sponsor": "Entresto",
+  "trial_phase": "2",
+  "nct_id": null,
+  "n_randomized": 8442,
+  "primary_outcome": "observed for the baseline NYHA class I/II vs",
+  "effect_metric": "HR",
+  "effect_estimate": 0.8,
+  "effect_ci_low": 0.73,
+  "effect_ci_high": 0.87,
+  "reported_in_label": true,
+  "pivotal_strict": true,
+  "pivotal_inclusive": true,
+  "source_page_refs": [
+   60,
+   65,
+   72,
+   81
+  ]
+ },
+ "seconds": 175
+}

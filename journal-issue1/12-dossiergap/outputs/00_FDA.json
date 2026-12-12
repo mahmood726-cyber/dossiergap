@@ -1,0 +1,30 @@
+{
+ "index": 0,
+ "source": "FDA",
+ "drug": "sacubitril/valsartan",
+ "brand": "Entresto",
+ "status": "extracted",
+ "record": {
+  "source": "FDA",
+  "dossier_id": "207620",
+  "drug_inn": "sacubitril/valsartan",
+  "sponsor": "Entresto",
+  "trial_phase": "3",
+  "nct_id": null,
+  "n_randomized": 8442,
+  "primary_outcome": "cardiovascular death or first heart failure hospitalization",
+  "effect_metric": "HR",
+  "effect_estimate": 0.8,
+  "effect_ci_low": 0.73,
+  "effect_ci_high": 0.87,
+  "reported_in_label": true,
+  "pivotal_strict": false,
+  "pivotal_inclusive": true,
+  "source_page_refs": [
+   55,
+   65,
+   68
+  ]
+ },
+ "seconds": 429
+}

@@ -1,0 +1,31 @@
+{
+ "index": 11,
+ "source": "EMA",
+ "drug": "vericiguat",
+ "brand": "Verquvo",
+ "status": "extracted",
+ "record": {
+  "source": "EMA",
+  "dossier_id": "EMEA/H/C/005325",
+  "drug_inn": "vericiguat",
+  "sponsor": "Verquvo",
+  "trial_phase": "3",
+  "nct_id": null,
+  "n_randomized": 5050,
+  "primary_outcome": "found with HRs larger than the overall effect",
+  "effect_metric": "HR",
+  "effect_estimate": 0.9,
+  "effect_ci_low": 0.82,
+  "effect_ci_high": 0.98,
+  "reported_in_label": true,
+  "pivotal_strict": true,
+  "pivotal_inclusive": true,
+  "source_page_refs": [
+   64,
+   70,
+   78,
+   97
+  ]
+ },
+ "seconds": 295
+}
