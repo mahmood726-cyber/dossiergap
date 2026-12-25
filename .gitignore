@@ -23,3 +23,6 @@ sentinel-findings.md
 sentinel-findings.jsonl
 review-findings.md
 review-findings.jsonl
+
+# Regenerated fixtures are stored on purpose (see outputs/REGEN-*.md)
+!outputs/dossier_trials.regen-*.csv
